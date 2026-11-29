@@ -1,0 +1,17 @@
+.DS_Store
+.build/
+*.xcodeproj
+Resources/Info.plist
+
+# Signing
+Config/Local.xcconfig
+*.p8
+*.p12
+*.cer
+*.provisionprofile
+
+# Editors and local tools
+.idea/
+.vscode/
+.*/
+!.github/

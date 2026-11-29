@@ -1,0 +1,7 @@
+// Put DEVELOPMENT_TEAM = <team ID> into Config/Local.xcconfig (ignored by git) to make a release.
+// Without it, builds are ad-hoc signed and only meant for this Mac.
+
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY = -
+
+#include? "Local.xcconfig"

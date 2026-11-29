@@ -1,6 +1,6 @@
 # Porthole Defaults
 
-A small Mac app that makes [Porthole](https://wiki.nevercold.eu) the default app for links and text files, and
+A small Mac app that makes [Porthole](https://apps.apple.com/app/id6839563579) the default app for links and text files, and
 restores the app you used before.
 
 Apps from the App Store run in the App Sandbox, which doesn't let them change default apps. That's why this is a
@@ -20,6 +20,14 @@ you need it to restore the previous apps.
 
 - macOS 15 or later
 - Porthole from the App Store
+
+## Installation
+
+1. Download the disk image from [Releases](../../releases/latest) and open it.
+2. Drag **Porthole Defaults** to **Applications** and open it from there.
+
+Releases are signed with Developer ID and notarized by Apple. If macOS says the app is damaged or can't be verified,
+don't open it. Download it again from this page.
 
 ## Building
 
@@ -48,3 +56,9 @@ Releases are signed with Developer ID and notarized by Apple. You need a Develop
    ```
 
 3. Run `make dmg`. The disk image ends up in `.build/release`.
+
+## License
+
+The code is available under the [MIT License](LICENSE). The Porthole name and icon, including the files in
+`Resources/Assets.xcassets`, are not covered by it. All rights to them are reserved. If you publish your own version,
+use a different name and icon.

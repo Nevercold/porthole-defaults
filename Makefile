@@ -31,7 +31,7 @@ dmg: project
 		-destination 'generic/platform=macOS' -archivePath $(RELEASE_DIR)/$(SCHEME).xcarchive \
 		-derivedDataPath $(BUILD_DIR) -allowProvisioningUpdates -quiet
 	xcodebuild -exportArchive -archivePath $(RELEASE_DIR)/$(SCHEME).xcarchive \
-		-exportOptionsPlist Config/ExportOptions.plist -exportPath $(RELEASE_DIR)/export -allowProvisioningUpdates
+		-exportOptionsPlist Config/ExportOptions.plist -exportPath $(RELEASE_DIR)/export
 	codesign --verify --strict --deep "$(RELEASE_DIR)/export/$(APP).app"
 	cp -R "$(RELEASE_DIR)/export/$(APP).app" $(RELEASE_DIR)/image/
 	ln -s /Applications $(RELEASE_DIR)/image/Applications

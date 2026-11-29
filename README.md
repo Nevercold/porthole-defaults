@@ -10,7 +10,7 @@ separate app.
 
 - **Links:** `sftp://`, `ssh://`, `ftp://` and `ftps://`
 - **Text files:** plain text, JSON, YAML, XML, shell scripts and logs
-- You choose each link and file type individually. macOS may ask you to confirm a change.
+- You choose each link and file type individually. When macOS asks, confirm the change.
 - It remembers the previous app, so you can go back with one click.
 
 It doesn't use the network and can't see your servers, passwords or keys. Your choices stay when you delete it, but
